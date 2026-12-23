@@ -1,1 +1,1 @@
-# Training
+# Training session at college
